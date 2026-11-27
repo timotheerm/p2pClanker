@@ -1,0 +1,10 @@
+/target
+node_modules/
+/dist
+.secrets/
+src-tauri/binaries/*
+!src-tauri/binaries/.gitkeep
+src-tauri/gen/
+*.gguf
+*.log
+.env
